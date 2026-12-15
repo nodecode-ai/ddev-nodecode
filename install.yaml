@@ -1,0 +1,4 @@
+name: nodecode
+
+project_files:
+  - commands/web/nodecode

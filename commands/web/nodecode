@@ -1,0 +1,11 @@
+#!/bin/bash
+#ddev-generated
+## Description: Run the Nodecode agent inside the web container (installs the CLI on first run)
+## Usage: nodecode [args...]
+## Example: "ddev nodecode --version"
+
+set -eu
+if ! command -v nodecode >/dev/null 2>&1; then
+  curl -fsSL https://nodecode.ai/install.sh | sh
+fi
+exec nodecode "$@"
